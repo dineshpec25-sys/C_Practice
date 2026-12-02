@@ -2,3 +2,4 @@ build/
 *.out
 *.exe
 build/
+linux/
